@@ -29,7 +29,7 @@ I'm interested in software engineering, cloud security, and building full-stack 
 - **[CloudFlow for Java](https://github.com/krish406/Cloudflow-for-Java)** — Security analysis framework for identifying sensitive data flows in serverless Java applications.
 - **[Weather Site](https://github.com/krish406/weather-site)** — Full-stack TypeScript, React, Node.js, and Express app for real-time weather data and geocoded searches.
 - **Sandwich Shack** — Full-stack sandwich shop system using React, Vite, Supabase, PostgreSQL, and PL/pgSQL for orders, inventory, and menu management.
-- **[Mariana Trench Test](https://github.com/krish406/MarianaTrenchTest)** — Reproduced and proposed a CMake fix for an Apple Silicon linker failure in Meta's Mariana Trench static analysis tool.
+
 
 ## 🏅 Certifications
 
