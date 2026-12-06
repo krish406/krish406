@@ -2,7 +2,7 @@
 
 Computer Science student at the **University of South Florida** with a 3.94 GPA, pursuing a B.S. in Computer Science and graduating in December 2026.
 
-I'm interested in software engineering, cloud security, and building full-stack applications.
+I'm interested in software engineering, cybersecurity, and building full-stack applications.
 
 ## 👨‍💻 Experience
 
