@@ -14,7 +14,7 @@ I'm interested in software engineering, cybersecurity, and building full-stack a
 
 **Undergraduate Security Researcher** · University of South Florida · May 2026 – Present
 
-- Extending [CloudFlow](https://github.com/seal-researches/Cloudflow-Java) to detect security-sensitive data flows in AWS Lambda applications.
+- Extending [CloudFlow](https://github.com/krish406/Cloudflow-for-Java) to detect security-sensitive data flows in AWS Lambda applications.
 - Implementing taint analysis with FlowDroid and JavaParser across Lambda handlers connected through cloud events.
 
 ## 🚀 Skills
