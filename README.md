@@ -14,7 +14,7 @@ I'm interested in software engineering, cybersecurity, and building full-stack a
 
 **Undergraduate Security Researcher** · University of South Florida · May 2026 – Present
 
-- Extending [CloudFlow](https://github.com/krish406/Cloudflow-for-Java) to detect security-sensitive data flows in AWS Lambda applications.
+- Extending [CloudFlow](https://github.com/seal-researches/Cloudflow-Java) to detect security-sensitive data flows in AWS Lambda applications.
 - Implementing taint analysis with FlowDroid and JavaParser across Lambda handlers connected through cloud events.
 
 ## 🚀 Skills
@@ -26,7 +26,7 @@ I'm interested in software engineering, cybersecurity, and building full-stack a
 
 ## 📚 Projects
 
-- **[CloudFlow for Java](https://github.com/krish406/Cloudflow-for-Java)** — Security analysis framework for identifying sensitive data flows in serverless Java applications.
+- **[CloudFlow for Java](https://github.com/seal-researches/Cloudflow-Java)** — Security analysis framework for identifying sensitive data flows in serverless Java applications.
 - **[Weather Site](https://github.com/krish406/weather-site)** — Full-stack TypeScript, React, Node.js, and Express app for real-time weather data and geocoded searches.
 - **Sandwich Shack** — Full-stack sandwich shop system using React, Vite, Supabase, PostgreSQL, and PL/pgSQL for orders, inventory, and menu management.
 
